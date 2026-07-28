@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Prime Glass | Glass Installation & Glass Shop, Brooklyn NY</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<meta name="description" content="The Prime Glass — glass installation, glass replacement, custom glass, shower doors and window services for homes and businesses in Brooklyn, NY." />
+<meta name="keywords" content="Glass Installation, Glass Company, Glass Shop, Glass Replacement, Custom Glass, Commercial Glass, Residential Glass, Shower Doors, Frameless Shower Doors, Windows, Window Installation, Window Replacement, Brooklyn" />
+<meta property="og:title" content="The Prime Glass — Glass Installation, Brooklyn NY" />
+<meta property="og:description" content="Custom glass, shower doors, windows and full glass installation services for Brooklyn homes and businesses." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://theprimeglass.com/" />
+<link rel="icon" href="https://www.theprimeglass.com/uploads/site-logo-image/logo.png"/>
+
+<style>
+  :root{
+    --ink:#10151a;
+    --paper:#f6f8f8;
+    --pane:#dceef2;
+    --pane-deep:#b8d8de;
+    --steel:#4f6b78;
+    --steel-light:#7c95a0;
+    --accent:#c8722e;
+    --line:rgba(16,21,26,0.14);
+    --line-soft:rgba(16,21,26,0.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter', system-ui, sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    margin:0;
+  }
+  .font-display{font-family:'Space Grotesk', sans-serif;}
+  .font-mono{font-family:'IBM Plex Mono', monospace;}
+
+  .container{max-width:1180px; margin:0 auto; padding:0 24px;}
+
+  /* header */
+  header.site{
+    position:fixed; top:0; left:0; right:0; z-index:50;
+    background:rgba(246,248,248,0.9);
+    backdrop-filter: blur(10px);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .nav-wrap{display:flex; align-items:center; justify-content:space-between; padding:16px 0;}
+  .brand-mark{display:flex; align-items:center; gap:12px;}
+  .brand-mark img{height:34px; width:auto; display:block;}
+  .brand-name{font-family:'Space Grotesk', sans-serif; font-weight:600; font-size:1.15rem; letter-spacing:-0.01em; color:var(--ink);}
+  .brand-name span{color:var(--accent);}
+  nav.desktop-nav{display:none; gap:32px; font-family:'IBM Plex Mono', monospace; font-size:0.8rem; letter-spacing:0.03em; text-transform:uppercase;}
+  nav.desktop-nav a{color:var(--steel); text-decoration:none; border-bottom:1px solid transparent; padding-bottom:4px; transition:border-color .2s, color .2s;}
+  nav.desktop-nav a:hover{color:var(--ink); border-color:var(--accent);}
+  @media(min-width:900px){ nav.desktop-nav{display:flex;} }
+  .call-btn{
+    font-family:'IBM Plex Mono', monospace; font-size:0.8rem; font-weight:500;
+    background:var(--ink); color:var(--paper); padding:11px 18px;
+    text-decoration:none; letter-spacing:0.02em; white-space:nowrap;
+    border:1px solid var(--ink);
+  }
+  .call-btn:hover{ background:var(--accent); border-color:var(--accent); }
+
+  /* hero */
+  .hero{
+    position:relative; padding:150px 0 110px; overflow:hidden;
+    background:
+      radial-gradient(circle at 85% 15%, rgba(200,114,46,0.10), transparent 45%),
+      var(--ink);
+    color:var(--paper);
+  }
+  .pane-stack{
+    position:absolute; top:0; right:0; bottom:0; width:56%;
+    display:flex; align-items:center; justify-content:center;
+    pointer-events:none;
+  }
+  .hero-photo{
+    position:absolute; width:78%; height:74%; top:50%; right:6%; transform:translateY(-50%);
+    overflow:hidden;
+    filter:saturate(0.9) brightness(0.85);
+  }
+  .hero-photo img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .hero-photo::after{
+    content:''; position:absolute; inset:0;
+    background:linear-gradient(100deg, var(--ink) 0%, rgba(16,21,26,0.35) 30%, rgba(16,21,26,0.15) 60%, rgba(16,21,26,0.55) 100%);
+  }
+  .pane{
+    position:absolute;
+    border:1px solid rgba(255,255,255,0.22);
+    background:linear-gradient(155deg, rgba(220,238,242,0.14), rgba(220,238,242,0.03));
+    backdrop-filter: blur(1px);
+    box-shadow:0 20px 60px rgba(0,0,0,0.35);
+  }
+  .pane-1{ width:340px; height:440px; transform:rotate(-6deg) translate(10%, -8%); }
+  .pane-2{ width:300px; height:400px; transform:rotate(4deg) translate(-4%, 6%); border-color:rgba(200,114,46,0.45); }
+  .pane-3{ width:260px; height:360px; transform:rotate(-2deg) translate(28%, 14%); }
+  .hero-inner{ position:relative; z-index:2; max-width:640px; }
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace; font-size:0.78rem; letter-spacing:0.14em;
+    text-transform:uppercase; color:var(--pane-deep); margin-bottom:20px; display:block;
+  }
+  h1.hero-title{
+    font-family:'Space Grotesk', sans-serif; font-weight:600; font-size:clamp(2.4rem, 5vw, 3.6rem);
+    line-height:1.05; letter-spacing:-0.02em; margin:0 0 22px;
+  }
+  h1.hero-title em{ color:var(--accent); font-style:normal; }
+  .hero p.lede{ font-size:1.08rem; color:rgba(246,248,248,0.78); max-width:520px; line-height:1.65; margin-bottom:36px; }
+  .hero-ctas{ display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+  .btn-primary{
+    font-family:'IBM Plex Mono', monospace; font-size:0.85rem; font-weight:500;
+    background:var(--accent); color:var(--ink); padding:14px 24px; text-decoration:none;
+    letter-spacing:0.02em; border:1px solid var(--accent);
+  }
+  .btn-primary:hover{ background:transparent; color:var(--paper); }
+  .btn-ghost{
+    font-family:'IBM Plex Mono', monospace; font-size:0.85rem;
+    color:var(--pane); text-decoration:none; border-bottom:1px solid rgba(220,238,242,0.4); padding-bottom:2px;
+  }
+  .hero-meta{ margin-top:44px; display:flex; gap:32px; flex-wrap:wrap; font-family:'IBM Plex Mono', monospace; font-size:0.78rem; color:rgba(246,248,248,0.55); }
+  .hero-meta strong{ display:block; color:var(--pane); font-size:0.95rem; font-weight:500; margin-bottom:2px; font-family:'Inter', sans-serif; }
+
+  /* section framing */
+  section{ padding:96px 0; border-bottom:1px solid var(--line-soft); }
+  .section-head{ margin-bottom:56px; max-width:640px; }
+  .section-tag{ font-family:'IBM Plex Mono', monospace; font-size:0.75rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); display:block; margin-bottom:14px; }
+  h2{ font-family:'Space Grotesk', sans-serif; font-weight:600; font-size:clamp(1.9rem, 3.4vw, 2.6rem); letter-spacing:-0.01em; margin:0; color:var(--ink); }
+  p.body-text{ color:var(--steel); font-size:1.02rem; line-height:1.75; }
+  a.inline-link{ color:var(--ink); text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:3px; font-weight:500; }
+  a.inline-link:hover{ color:var(--accent); }
+
+  /* about */
+  .about-grid{ display:grid; grid-template-columns:1fr; gap:48px; align-items:start; }
+  @media(min-width:900px){ .about-grid{ grid-template-columns:1.1fr 0.9fr; } }
+  .about-figure{ position:relative; border:1px solid var(--line); }
+  .about-figure img{ width:100%; display:block; height:100%; object-fit:cover; }
+  .about-figure::after{
+    content:''; position:absolute; inset:14px; border:1px solid var(--accent); pointer-events:none;
+  }
+
+  /* services */
+  .service-grid{ display:grid; grid-template-columns:1fr; gap:0; border-top:1px solid var(--line); }
+  @media(min-width:700px){ .service-grid{ grid-template-columns:repeat(2,1fr); } }
+  @media(min-width:1100px){ .service-grid{ grid-template-columns:repeat(3,1fr); } }
+  .service-card{
+    border-bottom:1px solid var(--line); border-right:1px solid var(--line);
+    padding:32px 28px; background:#fff;
+  }
+  .service-card .idx{ font-family:'IBM Plex Mono', monospace; font-size:0.75rem; color:var(--accent); display:block; margin-bottom:16px; }
+  .service-card h3{ font-family:'Space Grotesk', sans-serif; font-size:1.2rem; font-weight:600; margin:0 0 10px; }
+  .service-card p{ color:var(--steel); font-size:0.94rem; line-height:1.6; margin:0; }
+
+  /* why us */
+  .why-list{ display:grid; grid-template-columns:1fr; gap:1px; background:var(--line); border:1px solid var(--line); }
+  @media(min-width:900px){ .why-list{ grid-template-columns:repeat(3,1fr); } }
+  .why-item{ background:var(--pane); padding:36px 30px; }
+  .why-item h4{ font-family:'Space Grotesk', sans-serif; font-size:1.1rem; font-weight:600; margin:0 0 12px; }
+  .why-item p{ color:var(--steel); font-size:0.94rem; line-height:1.65; margin:0; }
+
+  /* faq */
+  .faq-item{ border-bottom:1px solid var(--line); }
+  .faq-item:first-child{ border-top:1px solid var(--line); }
+  .faq-q{
+    width:100%; display:flex; justify-content:space-between; align-items:center; gap:20px;
+    background:none; border:none; text-align:left; cursor:pointer; padding:24px 4px;
+    font-family:'Space Grotesk', sans-serif; font-size:1.05rem; font-weight:500; color:var(--ink);
+  }
+  .faq-q .plus{ font-family:'IBM Plex Mono', monospace; font-size:1.2rem; color:var(--accent); flex-shrink:0; transition:transform .2s; }
+  .faq-q[aria-expanded="true"] .plus{ transform:rotate(45deg); }
+  .faq-a{ max-height:0; overflow:hidden; transition:max-height .25s ease; }
+  .faq-a p{ padding:0 4px 24px; color:var(--steel); line-height:1.7; margin:0; max-width:640px; }
+
+  /* contact */
+  .contact-grid{ display:grid; grid-template-columns:1fr; gap:40px; }
+  @media(min-width:900px){ .contact-grid{ grid-template-columns:0.9fr 1.1fr; } }
+  dl.contact-list{ margin:0; }
+  dl.contact-list div{ padding:18px 0; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+  dl.contact-list dt{ font-family:'IBM Plex Mono', monospace; font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--steel-light); }
+  dl.contact-list dd{ margin:0; font-weight:500; text-align:right; }
+  dl.contact-list dd a{ color:var(--ink); text-decoration:none; border-bottom:1px solid var(--accent); }
+  .map-frame{ border:1px solid var(--line); height:100%; min-height:320px; }
+  .map-frame iframe{ width:100%; height:100%; min-height:320px; border:0; display:block; }
+
+  /* tags */
+  .tag-row{ display:flex; flex-wrap:wrap; gap:10px; }
+  .tag-row a{
+    font-family:'IBM Plex Mono', monospace; font-size:0.78rem; color:var(--steel);
+    border:1px solid var(--line); padding:8px 14px; text-decoration:none;
+  }
+  .tag-row a:hover{ border-color:var(--accent); color:var(--ink); }
+
+  footer.site{ background:var(--ink); color:rgba(246,248,248,0.55); padding:36px 0; font-family:'IBM Plex Mono', monospace; font-size:0.8rem; }
+  footer.site .container{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *{ transition:none !important; }
+  }
+
+  .mobile-menu{ display:none; position:fixed; inset:0; top:66px; background:var(--paper); z-index:49; padding:24px; }
+  .mobile-menu.open{ display:block; }
+  .mobile-menu a{ display:block; padding:14px 0; font-family:'IBM Plex Mono', monospace; text-transform:uppercase; letter-spacing:0.05em; font-size:0.85rem; color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line); }
+  .menu-btn{ background:none; border:none; cursor:pointer; padding:6px; }
+  @media(min-width:900px){ .menu-btn{ display:none; } }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a href="#home" class="brand-mark">
+      <img src="https://www.theprimeglass.com/uploads/site-logo-image/logo.png" alt="The Prime Glass logo" onerror="this.style.display='none'">
+      <span class="brand-name">The Prime<span> Glass</span></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div style="display:flex; align-items:center; gap:12px;">
+      <a href="tel:718-266-2653" class="call-btn" style="display:none" id="callBtnDesktop">718-266-2653</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10151a" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#why">Why Us</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact">Contact</a>
+  <a href="tel:718-266-2653">Call 718-266-2653</a>
+</div>
+
+<main id="home">
+
+  <section class="hero" style="border-bottom:none; padding-top:150px;">
+    <div class="pane-stack" aria-hidden="true">
+      <div class="hero-photo">
+        <img src="https://www.theprimeglass.com/images/service-bg.jpg" alt="" onerror="this.parentElement.style.display='none'">
+      </div>
+      
+    </div>
+    <div class="container">
+      <div class="hero-inner">
+        <span class="eyebrow">Brooklyn, NY — Glass Company</span>
+        <h1 class="hero-title">Precision <em>glass installation</em> for homes and businesses across Brooklyn.</h1>
+        <p class="lede">The Prime Glass cuts, fits, and installs custom glass, shower doors, and windows built to sit flush, seal tight, and last. One shop, every glass job — measured right the first time.</p>
+        <div class="hero-ctas">
+          <a href="tel:718-266-2653" class="btn-primary">Call 718-266-2653</a>
+          <a href="#contact" class="btn-ghost">Get a quote →</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>840 McDonald Ave</strong>Brooklyn, NY 11218</div>
+          <div><strong>Glass Shop & Contractor</strong>Residential + Commercial</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <span class="section-tag">About The Prime Glass</span>
+          <h2 style="margin-bottom:24px;">Brooklyn's shop for custom, commercial, and residential glass.</h2>
+          <p class="body-text" style="margin-bottom:18px;">The Prime Glass is a <a href="https://theprimeglass.com/" class="inline-link">glass company</a> based on McDonald Ave in Brooklyn, serving homeowners, property managers, and businesses across the borough. We handle everything from a single cracked pane to a full storefront, working out of a shop set up for precise cutting, tempering coordination, and clean, on-site fitting.</p>
+          <p class="body-text" style="margin-bottom:18px;">Our focus is <a href="https://theprimeglass.com/" class="inline-link"><b>glass installation</b></a> done right the first time: accurate measurements, hardware that's rated for the job, and edges that are cut and finished to sit flush. Whether it's a frameless shower enclosure, a replacement window, or a custom mirror wall, every piece is templated on site before it's cut, so there's no guessing when it comes time to install.</p>
+          <p class="body-text">As a full <a href="https://www.google.com/maps?cid=3211526618292940182" class="inline-link">glass shop</a> and contractor, we also take on commercial accounts — storefront glazing, office partitions, and glass repairs on a schedule that works around business hours. Every job, big or small, gets the same shop-grade attention to fit and finish.</p>
+        </div>
+        <div class="about-figure">
+          <img src="https://www.theprimeglass.com/phpThumb/phpThumb.php?src=../uploads/home-banner/GYC57XW3M4-20210427-004923.jpg&w=1600&h=670&zc=1" alt="Glass installation work by The Prime Glass">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" style="padding-bottom:0;">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">What We Do</span>
+        <h2>Our Services</h2>
+      </div>
+    </div>
+    <div class="container" style="padding:0;">
+      <div class="service-grid">
+        <div class="service-card">
+          <span class="idx">01</span>
+          <h3>Glass Installation</h3>
+          <p>Full <a href="https://theprimeglass.com/" class="inline-link">glass installation</a> for new construction and renovations — storefronts, partitions, tabletops, and fixed panels, templated and fit on site.</p>
+        </div>
+        <div class="service-card">
+          <span class="idx">02</span>
+          <h3>Glass Replacement</h3>
+          <p>Cracked, foggy, or broken pane? We handle fast <a href="https://www.google.com/maps?cid=3211526618292940182" class="inline-link">glass replacement</a> for windows, doors, and storefronts without replacing the whole frame when it isn't needed.</p>
+        </div>
+        <div class="service-card">
+          <span class="idx">03</span>
+          <h3>Custom Glass</h3>
+          <p><a href="https://theprimeglass.com/" class="inline-link">Custom glass</a> cut to your exact dimensions — tabletops, shelving, cabinet inserts, and specialty cuts for awkward or non-standard spaces.</p>
+        </div>
+        <div class="service-card">
+          <span class="idx">04</span>
+          <h3>Shower Doors & Enclosures</h3>
+          <p>Frameless and semi-frameless <a href="https://theprimeglass.com/" class="inline-link">shower doors</a>, custom shower enclosures, and hardware finishes to match your bathroom.</p>
+        </div>
+        <div class="service-card">
+          <span class="idx">05</span>
+          <h3>Commercial Glass</h3>
+          <p><a href="https://www.google.com/maps?cid=3211526618292940182" class="inline-link">Commercial glass</a> services for storefronts, office partitions, and retail spaces, scheduled around your operating hours.</p>
+        </div>
+        <div class="service-card" style="border-right:none;">
+          <span class="idx">06</span>
+          <h3>Windows</h3>
+          <p><a href="https://www.google.com/maps?cid=3211526618292940182" class="inline-link">Window installation</a> and window replacement for homes and multi-unit buildings, with attention to seal and sightline.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Why Choose Us</span>
+        <h2>Why Choose The Prime Glass?</h2>
+      </div>
+      <div class="why-list">
+        <div class="why-item">
+          <h4>Shop-Cut Precision</h4>
+          <p>Every piece is measured and templated before it's cut, so <a href="https://theprimeglass.com/" class="inline-link">custom glass</a> and shower doors arrive ready to install — not ready to adjust.</p>
+        </div>
+        <div class="why-item">
+          <h4>Residential & Commercial in One Shop</h4>
+          <p>From a single home window to a full storefront, our team handles <a href="https://www.google.com/maps?cid=3211526618292940182" class="inline-link">residential glass</a> and commercial jobs with the same crew and standards.</p>
+        </div>
+        <div class="why-item">
+          <h4>Straight Answers on Timing & Cost</h4>
+          <p>We walk you through the options, the lead time, and the price before any glass is cut — no surprises when the install crew shows up.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Questions</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>What areas do you serve?</span><span class="plus">+</span>
+          </button>
+          <div class="faq-a"><p>We're based at 840 McDonald Ave in Brooklyn and serve homeowners and businesses throughout the borough, including nearby neighborhoods and multi-unit buildings.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Do you install frameless shower doors?</span><span class="plus">+</span>
+          </button>
+          <div class="faq-a"><p>Yes. We template your shower opening on site and fabricate frameless or semi-frameless doors to fit, with a range of hardware finishes to match your bathroom.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Can you replace just a cracked pane, or does the whole window need to go?</span><span class="plus">+</span>
+          </button>
+          <div class="faq-a"><p>In most cases we can replace just the glass pane if the frame is still sound. We'll inspect the frame first and tell you honestly whether a full window replacement is actually needed.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Do you handle commercial storefront glass?</span><span class="plus">+</span>
+          </button>
+          <div class="faq-a"><p>Yes, we regularly work with retail and office spaces on storefront glazing, partitions, and repairs, and can schedule work around your business hours.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>How soon can I get an estimate or installation scheduled?</span><span class="plus">+</span>
+          </button>
+          <div class="faq-a"><p>Call 718-266-2653 and we'll typically get a measurement or estimate scheduled within a few days, with installation timing depending on the glass being ordered.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="border-bottom:none;">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Contact Information</h2>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <dl class="contact-list">
+            <div><dt>Business</dt><dd>The Prime Glass</dd></div>
+            <div><dt>Address</dt><dd>840 McDonald Ave<br>Brooklyn, NY 11218</dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:718-266-2653">718-266-2653</a></dd></div>
+            <div><dt>Website</dt><dd><a href="https://theprimeglass.com/" target="_blank" rel="noopener">theprimeglass.com</a></dd></div>
+            <div><dt>Listing</dt><dd><a href="https://www.google.com/maps?cid=3211526618292940182" target="_blank" rel="noopener">Google Maps profile</a></dd></div>
+          </dl>
+          <div style="margin-top:28px;">
+            <a href="tel:718-266-2653" class="btn-primary" style="color:var(--paper); background:var(--ink); border-color:var(--ink); display:inline-block;">Call 718-266-2653</a>
+          </div>
+        </div>
+        <div class="map-frame">
+          <iframe
+            src="https://www.google.com/maps?q=840+McDonald+Ave,+Brooklyn,+NY+11218&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="The Prime Glass location map"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:56px; padding-bottom:56px;">
+    <div class="container">
+      <h3 class="font-display" style="font-size:1rem; letter-spacing:0.02em; color:var(--steel); margin:0 0 18px; text-transform:uppercase; font-family:'IBM Plex Mono', monospace; font-weight:500;">Related Services</h3>
+      <div class="tag-row">
+        <a href="https://theprimeglass.com/">Glass Installation</a>
+        <a href="https://www.google.com/maps?cid=3211526618292940182">Glass Shop</a>
+        <a href="https://theprimeglass.com/">Custom Glass</a>
+        <a href="https://www.google.com/maps?cid=3211526618292940182">Glass Replacement</a>
+        <a href="https://theprimeglass.com/">Commercial Glass</a>
+        <a href="https://www.google.com/maps?cid=3211526618292940182">Residential Glass</a>
+        <a href="https://theprimeglass.com/">Shower Doors</a>
+        <a href="https://www.google.com/maps?cid=3211526618292940182">Frameless Shower Doors</a>
+        <a href="https://theprimeglass.com/">Window Installation</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <span>&copy; <span id="year"></span> The Prime Glass — 840 McDonald Ave, Brooklyn, NY 11218</span>
+    <span>718-266-2653</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  document.querySelectorAll('.faq-q').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const answer = btn.nextElementSibling;
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(b=>{ b.setAttribute('aria-expanded','false'); b.nextElementSibling.style.maxHeight = null; });
+      if(!expanded){
+        btn.setAttribute('aria-expanded','true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', ()=> mobileMenu.classList.toggle('open'));
+  mobileMenu.querySelectorAll('a').forEach(a=> a.addEventListener('click', ()=> mobileMenu.classList.remove('open')));
+
+  function updateCallBtn(){
+    document.getElementById('callBtnDesktop').style.display = window.innerWidth >= 900 ? 'inline-block' : 'none';
+  }
+  updateCallBtn();
+  window.addEventListener('resize', updateCallBtn);
+</script>
+
+</body>
+</html>
